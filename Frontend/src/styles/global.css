@@ -1,0 +1,201 @@
+body {
+  background: linear-gradient(to bottom,
+    #f5d7c3 0%,
+    #f5d7c3 35%,
+    #fbe4f2 100%);
+  font-family: "Outfit", sans-serif;
+  text-align: center;
+  margin: 0;
+}
+
+.page-wrapper {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.page-wrapper>main {
+  flex: 1;
+}
+
+.main-and-fade {
+  position: relative;
+  z-index: 1;
+}
+
+
+.navbar {
+  display: flex;
+  justify-content: space-around;
+  padding: 1rem;
+}
+
+.register-btn {
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  background-color: #d38b70;
+  color: white;
+  border: none;
+  border-radius: 1rem;
+  cursor: pointer;
+}
+
+.columns {
+  display: flex;
+  justify-content: space-around;
+  margin: 2rem;
+  gap: 2rem;
+}
+
+.recipe-column {
+  background: #fef5e6;
+  padding: 2rem;
+  border-radius: 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  max-width: 35rem;
+  text-align: center;
+  box-shadow: inset 0 0 12px rgba(100, 60, 40, 0.1),
+    0 8px 20px rgba(100, 60, 40, 0.2);
+  border: 2px double #c9a078;
+  animation: fadeUp 1s ease forwards;
+  transition: transform 0.3s ease;
+  position: relative;
+}
+
+.small-column {
+  width: 20%;
+  height: 50%;
+}
+
+.recipe-column::before {
+  content: "";
+  position: absolute;
+  border-radius: 25px;
+  inset: 0;
+  background-image: url("/textures/wooden-texture.png");
+  background-size: cover;
+  background-position: center;
+  opacity: 0.4;
+  z-index: -1;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.column-title {
+  font-family: "Cinzel Decorative", serif;
+  font-size: 1.5rem;
+  color: #5e3d2d;
+  margin-bottom: 1rem;
+  text-shadow: 1px 1px 2px #fff2e6;
+  width: 100%;
+  text-align: center;
+}
+
+.recipe-card {
+  width: 80% !important;
+  background-color: #fff4eb;
+  border-radius: 1rem;
+  padding: 0.6rem 1rem;
+  margin: 0.5rem 0;
+  font-weight: bold;
+  text-align: center;
+  color: #4b2e2e;
+  border: 1px solid #f4c3b2;
+  transition: all 0.3s ease;
+  position: relative;
+  box-shadow: 0 4px 10px rgba(240, 190, 150, 0.3);
+  animation: fadeIn 0.6s ease-in-out;
+  cursor: pointer;
+}
+
+.recipe-card:hover {
+  transform: translateY(-3px) scale(1.03);
+  box-shadow: 0 0 10px rgba(255, 180, 120, 0.4),
+    0 0 18px rgba(255, 220, 180, 0.3);
+}
+
+.recipe-card::before {
+  content: "";
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  font-size: 1.2rem;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.recipe-card:hover::before {
+  content: "✨";
+  opacity: 1;
+}
+
+.column-icon {
+  width: 60px;
+  height: auto;
+  margin-bottom: 1rem;
+}
+
+.div-title {
+  display: flex;
+}
+
+@media (max-width: 768px) {
+  .columns {
+    flex-direction: column;
+    align-items: center;
+    margin: 1rem;
+    gap: 1.5rem;
+  }
+
+  .recipe-column {
+    width: 90% !important;
+  }
+
+  .small-column {
+    width: 70% !important;
+  }
+
+  .column-icon {
+    width: 48px;
+  }
+
+  .column-title {
+    font-size: 1.2rem;
+  }
+
+  .recipe-card {
+    width: 90% !important;
+  }
+
+  .div-title {
+    flex-direction: column;
+    align-items: center;
+  }
+}

@@ -1,0 +1,77 @@
+
+.recipe-card-all {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  max-width: 50rem;
+  background-color: #fff4eb;
+  border: 1px solid #f4c3b2;
+  border-radius: 1rem;
+  padding: 0.5rem;
+  color: #4b2e2e;
+  box-shadow: 0 20px 20px rgba(240, 190, 150, 0.3);
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+.recipe-card-all:hover {
+  transform: scale(1.02);
+}
+
+.recipe-card-all::before {
+  content: "";
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  font-size: 1.2rem;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.recipe-card-all:hover::before {
+  content: "✨";
+  opacity: 1;
+}
+
+.recipe-img {
+  flex: 0 0 20rem;     
+  height: 18rem !important;
+  width: 20rem !important;
+  border-radius: 0.5rem;
+  align-self: center !important;
+  margin: 1rem 1rem auto 1rem;
+
+}
+
+.recipe-content {
+  flex: 1;            
+  text-align: center;
+}
+.recipe-content h3 {
+  margin: 0 0 1rem;
+  font-size: 1.1rem;
+}
+.recipe-meta {
+  margin: 0;
+  font-size: 0.85rem;
+  opacity: 0.8;
+}
+
+.lvl-icon {
+  width: 2rem;
+  height: 2rem;
+  vertical-align: middle;
+  margin-left: 1rem;
+}
+
+.allergens {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.allergen-icon {
+  width: 32px;
+  height: 32px;
+}
+

@@ -1,0 +1,103 @@
+.recipes-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  padding: 2rem 1rem;
+}
+
+.favorite-card-wrapper {
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+
+.card-inner {
+  position: relative;
+  width: 100%;
+  
+}
+
+.favorites-view .recipe-card-all::before {
+  display: none !important;
+  opacity: 0 !important;
+  content: none !important;
+  pointer-events: none;
+}
+
+.favorites-view {
+  padding-top: 6rem;
+  font-family: "Outfit", sans-serif;
+  text-align: center;
+}
+
+.favorites-title {
+  font-size: 2.5rem;
+  font-family: 'Dancing Script', cursive;
+  color: #5a2a78;
+  text-shadow: 0 0 6px #eecfff;
+  margin-bottom: 2rem;
+}
+
+.no-favorites {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation: fadeIn 1s ease-in-out;
+}
+
+.no-favorites-img {
+  width: 200px;
+  margin-bottom: 1.5rem;
+}
+
+.no-favorites-text {
+  font-size: 1.2rem;
+  color: #6e2a5a;
+  font-style: italic;
+  text-shadow: 0 0 2px #ffd6f0;
+}
+
+.remove-fav-btn {
+    position: absolute;
+  top: 12px;
+  right: 12px;
+  background: #ffe3ed;
+  border: 2px solid #ffb3c6;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #c7366d;
+  cursor: pointer;
+  box-shadow: 0 0 8px #ffcde6;
+  transition: all 0.3s ease-in-out;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.remove-fav-btn:hover {
+    background: #ffd6e8;
+  color: #7a2c5e;
+  transform: scale(1.2) rotate(8deg);
+  box-shadow: 0 0 12px #ffbde0, 0 0 6px #ff9ccf;
+}
+
+.no-favorites-text a {
+  color: #c67edb;
+  text-decoration: none;
+  font-weight: bold;
+  margin-left: 0.3rem;
+  transition: all 0.3s ease-in-out;
+  text-shadow: 0 0 4px #fdd6f3;
+}
+
+.no-favorites-text a:hover {
+  color: #a550c5;
+  text-shadow: 0 0 8px #dda8d6;
+  transform: scale(1.05);
+}

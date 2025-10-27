@@ -1,0 +1,105 @@
+.all-recipes {
+  padding: 5rem 2rem 2rem 2rem;
+  text-align: center;
+}
+
+.recipes-title {
+  font-family: 'Dancing Script', cursive;
+  font-size: 4rem;
+  margin-bottom: 1rem;
+  color: #5e3d2d;
+  text-shadow: 1px 1px 2px #ffe7d6;
+}
+
+.search-input {
+  padding: 0.5rem 1rem;
+  border-radius: 1rem;
+  border: 2px solid #d2a88f;
+  margin-bottom: 2rem;
+  font-family: "Quicksand", sans-serif;
+}
+
+.recipe-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;  
+  gap: 2rem;
+  justify-content: center;   
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+.page-btn,
+.page-number-btn {
+  background-color: #f3e8ff;
+  border: 2px solid #c084fc;
+  border-radius: 12px;
+  padding: 0.4rem 0.8rem;
+  cursor: pointer;
+  font-weight: bold;
+  font-family: 'Courier New', monospace;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+  box-shadow: 0 0 4px rgba(180, 120, 255, 0.4);
+}
+
+.page-btn:hover,
+.page-number-btn:hover {
+  background-color: #d8b4fe;
+  transform: scale(1.05);
+}
+
+.page-number-btn.active {
+  background-color: #a855f7;
+  color: white;
+  box-shadow: 0 0 10px #a855f7, 0 0 4px #facc15;
+}
+.arrow-icon {
+  width: 24px;
+  height: 24px;
+  
+  filter: drop-shadow(0 0 2px #a855f7);
+}
+
+.no-recipes-message {
+  margin-top: 2rem;
+  text-align: center;
+  font-family: 'Comfortaa', sans-serif; /* o tu fuente general */
+  font-size: 1.1rem;
+  color: #7c3aed;
+  animation: fadeIn 0.4s ease;
+  padding: 1rem;
+}
+
+.pixie-icon {
+  width: 12rem;
+  height: auto;
+  margin-bottom: 0.5rem;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}
+
+.scroll-icon {
+  width: 5rem;
+  height: 5rem;
+  vertical-align: middle;
+  animation: float 3s ease-in-out infinite;
+}
+
+

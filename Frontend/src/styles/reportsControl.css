@@ -1,0 +1,181 @@
+.users-control {
+  padding: 2rem;
+  font-family: "Outfit", sans-serif;
+  background: #fffafc;
+  border-radius: 20px;
+  max-width: 800px;
+  margin: 8rem auto 2rem auto;
+}
+
+.council-title {
+  font-family: 'Dancing Script', cursive;
+  color: #5A3A78;
+  font-size: 3rem;
+  text-shadow:
+    0 0 3px #d3a5ff,
+    0 0 6px #b27fff,
+    0 0 9px #a56cf0;
+}
+
+.council-help-msg {
+  font-size: 1rem;
+  color: #5e3b5d;
+  background: #f1e1f8;
+  padding: 0.75rem 1.25rem;
+  border-radius: 12px;
+  margin: 1rem 0 2rem 0;
+  box-shadow: 0 0 10px #f6e3ff;
+}
+
+
+.council-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.council-item {
+  border: 2px solid #e8c0e9;
+  border-radius: 12px;
+  margin: 1rem 0;
+  padding: 1rem;
+  background: #fef6ff;
+  box-shadow: 0 0 10px #f7e4ff;
+}
+
+.council-comment {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.council-avatar {
+  width: 50px;
+  height: 50px;
+  flex-shrink: 0;
+}
+
+.council-text {
+  margin: 0.5rem 0;
+  color: #6723be;
+}
+
+.council-reportes {
+  font-size: 0.9rem;
+  color: #a74474;
+}
+
+.council-razones {
+  text-align: left;
+}
+
+.council-actions {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+
+.delete-btn {
+  background: #ffe3e3;
+  border: 1px solid #e09e9e;
+  border-radius: 10px;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+}
+
+.ban-btn {
+  background: #ffe9c7;
+  border: 1px solid #e1a76e;
+  border-radius: 10px;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+}
+
+
+.delete-btn.active,
+.ban-btn.active {
+  background-color: #dcdcdc;
+  color: #444;
+  box-shadow: 0 0 5px #aaa;
+  transform: scale(1.03);
+  font-weight: bold;
+}
+
+.finalizar-btn {
+  background-color: #e9dfff;
+  border: 1px solid #b599ff;
+  border-radius: 10px;
+  padding: 0.5rem 1rem;
+  font-weight: bold;
+  color: #4b378f;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.finalizar-btn:hover {
+  transform: scale(1.05);
+}
+
+.council-pending-msg {
+  margin-top: 0.5rem;
+  padding: 0.6rem 1rem;
+  background: #f7f2ff;
+  border-left: 4px solid #b488f4;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  color: #543a7c;
+}
+
+.ban-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(40, 10, 80, 0.3); /* fondo semi-transparente mágico */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999; /* encima de todo */
+}
+
+.ban-modal-content {
+  background: #fff6fd;
+  border: 3px solid #d7b4f9;
+  border-radius: 20px;
+  padding: 2rem;
+  max-width: 400px;
+  width: 90%;
+  box-shadow: 0 0 20px #e5c9ff;
+  font-family: "Outfit", sans-serif;
+  animation: fadeIn 0.3s ease;
+}
+
+.ban-modal-content label {
+  display: block;
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+
+.modal-actions {
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+
+
+
+
+

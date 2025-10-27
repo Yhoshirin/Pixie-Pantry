@@ -1,0 +1,41 @@
+.access-denied-container {
+  text-align: center;
+  padding: 4rem 2rem;
+  margin-top: 3rem;
+  font-family: "Outfit", sans-serif;
+  color: #6a2e5b;
+  animation: fadeIn 1s ease-in-out;
+}
+
+.access-denied-img {
+  width: 200px;
+  animation: floatPixie 4s ease-in-out infinite;
+}
+
+.access-denied-title {
+  font-size: 2.5rem;
+  margin-top: 1.5rem;
+  color: #d1426f;
+  text-shadow: 0 0 4px #ffd6f3;
+}
+
+.access-denied-message {
+  font-size: 1.2rem;
+  margin-top: 1rem;
+  color: #874d94;
+  text-shadow: 0 0 2px #fce0f8;
+}
+
+@keyframes floatPixie {
+  0% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+}
