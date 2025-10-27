@@ -24,7 +24,6 @@ Users can register, create personal pantries, favorite recipes, and explore seas
 ### Frontend
 - React + React Router
 - HTML5 / CSS3
-- TailwindCSS (custom animations and styles)
 - Fetch API
 
 ### Backend
